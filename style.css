@@ -1,0 +1,27 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f8f8;
+  color: #333;
+  margin: 20px;
+}
+
+h1 {
+  color: #d00000;
+  text-align: left;
+  margin-left: 20px;
+}
+
+h2 {
+  color: #d00000;
+  border-bottom: 2px solid #d00000;
+}
+
+footer {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 0.9em;
+}
+.name {
+  text-align: left;
+  margin-left: 20px;
+}
